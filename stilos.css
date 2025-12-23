@@ -1,0 +1,273 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration:none;
+    list-style: none;}
+body {
+    font-family: Arial, sans-serif;
+    background-image: url(imagenes/fondo/fondo.jpg);
+background-repeat: no-repeat;
+background-size:auto
+}
+.container {
+    max-width: 1040px;
+    margin:0 auto;
+}
+nav {
+    background-color: #333;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+nav ul li {
+    float: left;
+}
+
+nav ul li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 15px 10px;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    background-color: #111;
+}
+
+/*boton*/
+
+/*inicio*/
+.B1 {
+    border: 0;
+    background-image: linear-gradient(150deg,#9500ff,#09f,#00ddff);
+    border-radius: 8px;
+    color: #fff;
+    
+    display:flex;
+    padding-left:10% ;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    font-size: 40px;
+    cursor: pointer;
+    transition: .3s;
+
+
+}
+.B1 span {
+    background-color: #111;
+    
+    border-radius: 6px;
+    transition: .3s;
+
+}
+.B1:hover span{
+    background: none;
+
+}
+.B1:active {
+    transform: scale(0.9);
+}
+.caja1{
+    padding-left: 10%; 
+    padding-right: 10%;
+    padding-top:5%; 
+    
+}
+.caja2{
+    
+    padding-left: 10%; 
+    padding-top:5%; 
+padding-right: 10%;
+    
+}
+
+.caja3{
+   
+    padding-left: 10%; 
+    padding-top:5%; 
+    padding-right: 10%;
+    
+}
+
+.caja4{
+    
+    padding-left: 10%; 
+    padding-top:5%; 
+    padding-right: 10%;
+    
+}
+
+/*inicio*/
+/*imagenes de caja de abeja*/
+
+.gallery {
+    display: flex;
+    gap: 10px;
+    padding-top: 5%;
+    padding-left: 2%;
+    padding-right: 2%;
+}
+
+.image-boxvideo {
+    border: 2px solid #ccc;
+    padding: 15%;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+   
+}
+
+.image-box {
+    border:  solid #ccc;
+    padding: 1px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.image-box img {
+    max-width: 100%;
+    height: auto;
+    display: flex;
+}
+.imagen0 {
+    width: 200%;
+    height: 500%;
+    
+}
+/*imagenes de caja de abeja*/
+
+.imgGrande {
+    padding-left: 10px;
+    padding-top: 50px;
+    padding-right: 20px;
+    width: 95%;
+    height: 80%;
+
+
+}
+.slider {
+    aspect-ratio: 10 / 16;
+    width: 300px;
+    position:relative;
+    display: flex;
+    overflow: scroll;
+    scroll-snap-type: x mandatory;
+    
+}
+.slider img {
+
+    width: 100%;
+    left: 0;
+    position: sticky;
+    object-fit: cover;
+    border-radius: 5px;
+    scroll-snap-align: center;
+}
+/*inicio*/
+.imgsolucion {
+    width: 100%;
+    margin-top: 50px;
+}
+.container1 {
+  position: absolute;
+  top: 80%;
+  left: 50%;
+  margin-left: -64.5px;
+  margin-top: -85.5px;
+}
+
+.ghost {
+  animation: float 3s ease-out infinite;
+}
+
+@keyframes float {
+  50% {
+     transform: translate(0, 20px);
+  }
+}
+.shadowFrame {
+  width: 130px;
+  margin-top: 15px;
+}
+.shadow {
+  animation: shrink 3s ease-out infinite;
+  transform-origin: center center;
+  ellipse {
+    transform-origin: center center;
+  }
+}
+
+@keyframes shrink {
+  0% {
+    width: 90%;
+    margin: 0 5%;
+  }
+  50% {
+    width: 60%;
+    margin: 0 18%;
+  }
+  100% {
+    width: 90%;
+    margin: 0 5%;
+  }
+}
+.contenedor {
+	
+	display: fixed;
+	width: 300px;
+	height: 40px;
+	color: white;
+	font-size: 40px;
+	line-height: 40px;
+	
+	position: absolute;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	left: 0;
+	margin: auto;
+	overflow: hidden;
+	
+}
+
+ul {
+	list-style: none;
+	padding-left: 10px;
+	animation: cambiar 7s infinite;
+}
+
+ul, p {
+	margin: 0;
+}
+
+/*aderca de*/
+.swiper {
+    margin-top: 40px;
+    
+}
+.swiper-slide {
+    margin-bottom: 70px;
+    box-shadow: 0 30px 30px rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    position:relative;
+}
+.swiper-slide img {
+    width: 330px;
+    height: 400px;
+    margin-left: 15px;
+    border-radius: 15px;
+}
+.swiper-txt {
+    position: absolute;
+    padding: 10px;
+}
+.swiper-txt h3 {
+    font-size: 2cm;
+    margin-bottom: 1px;
+    color: #e71b1b;
+}
